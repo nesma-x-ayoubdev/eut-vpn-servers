@@ -1,8 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "servers": [
-    {"name": "PLACEHOLDER EU 1", "address": "eu1.example.com:443", "duration": "30 يوم"},
-    {"name": "PLACEHOLDER EU 2", "address": "eu2.example.com:443", "duration": "7 أيام"},
-    {"name": "PLACEHOLDER EU 3", "address": "eu3.example.com:8443", "duration": "15 يوم"}
-  ]
+ "updated": "2026-12-07",
+ "servers": [
+  {"name": "EUT SV BY AYOUB ❤️", "address": "eut-settings://+kE8+my3o/BS7bs2ZswM9vrJ0RR75ZQXnJx8nZlyqLX/pneKsPyUiENStlKsshFtImHToBx7tSsF\nPKXmjPYpsgLcT+St8ubhVoIGQSWoEySwMtHygynsvUGw/SpPqmC7u7liJBYi/mfgmbkBx4OhxyOZ\nsNrNegkUJaakUWhZ7zA2/DYInHi+npIGXLoG/b1LndamyZxIqcvgbxazwg0WLwXd9+J5z09/QjhO\nnA1H7H1FRp62KRNXpyAe1pv3GiBODGQscpLF2sEiAXnpOLg+8VFdU/1uP1rAC4q1R7bc3RYELIN2\nryl0/MtovU8ICQi3SunLSKN4zSCrchCvBIYDbD2NdrMk0ynmi8iar3NkJBXeRprcoI5XUBX97JNA\nzXAHNQR0HM7U/zoGhgkYvnan8g6RRcC0cIACDQh2MOf/cYjz6g+j6pwzXTgL4hC4xN5L\n:WUhMVjhWWC8rVG0zQE48eQ==", "duration": "ساعة واحدة"}
+ ]
 }
