@@ -1,0 +1,8 @@
+{
+  "updated": "2026-12-07",
+  "servers": [
+    {"name": "PLACEHOLDER EU 1", "address": "eu1.example.com:443", "duration": "30 يوم"},
+    {"name": "PLACEHOLDER EU 2", "address": "eu2.example.com:443", "duration": "7 أيام"},
+    {"name": "PLACEHOLDER EU 3", "address": "eu3.example.com:8443", "duration": "15 يوم"}
+  ]
+}
